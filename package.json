@@ -1,4 +1,21 @@
 {
+  "name": "@jsmono/vue-datatables",
+  "version": "1.0.0",
+  "description": "Dependency curator for DataTables v3 with all official extensions, Vue 3, Bootstrap 5.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "bugs": {
+    "url": ""
+  },
+  "homepage": "",
+  "peerDependencies": {
+    "jquery": "^4",
+    "bootstrap": "^5"
+  },
   "dependencies": {
     "bootstrap": "~5",
     "datatables.net-autofill-bs5": "^3.0.0-beta.1",
